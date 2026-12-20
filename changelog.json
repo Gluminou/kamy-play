@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.6",
+    "date": "2026-12-20",
+    "notes": [
+      "Pied de page encore plus compact : la ligne ne garde que le numéro de version et tient sur une ligne sur téléphone. Aucun changement de jeu."
+    ]
+  },
+  {
     "version": "0.2.5",
     "date": "2026-12-19",
     "notes": [
